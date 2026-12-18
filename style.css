@@ -53,11 +53,23 @@ section + section {
  color: #454545;
 }
 
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: left;
+}
+
 
 h1 {
 line-height: 140%;
 font-size: 40px;
 font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+text-align: center;
+font-family: 'Playfair Display', serif;
+font-size: 32px;
 }
 
 h1, h2 {
@@ -72,10 +84,15 @@ h3 {
     font-family: 'Playfair Display', serif;
     color: #043f47;
     padding: 8px;
+    font-size: 24px;
 }
 
 ol {
  padding-left: 24px;
+ font-size: 16px;
+    /* line-height: 1.5; */
+    text-align: left;
+
 }
 
 footer {
@@ -84,4 +101,3 @@ footer {
     padding-bottom: 24px;
     color: #F7F5EF
 }
-
