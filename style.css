@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');s
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    line-height: 150%;
+
+}
+
+body {
+ background-color: #F7F5EF;
+ background-size: cover;
+}
+
+#page {
+ box-sizing: border-box;
+  width: 800px;
+  max-width: 600px ;
+  padding: 24px;
+  background-color: #DCEFF0;
+  border-radius: 24px;
+  margin: 48px auto;
+}
+
+#imagem-principal, #imagem-segunda {
+display: block;
+margin: 0 auto;
+width: 100%;
+/* padding-top: 16px; */
+border-radius: 16px;
+}
+
+#imagem-descrição {
+display: block;
+margin: 0 auto;
+width: 100%;
+border-radius: 12px;
+}
+
+main {
+ padding: 16px;
+}
+
+section + section {
+ margin-top: 24px;
+}
+
+#About p + p {
+ margin: 16px;
+ color: #454545;
+}
+
+
+h1 {
+line-height: 140%;
+font-size: 40px;
+font-family: 'Poppins', sans-serif;
+}
+
+h1, h2 {
+ color: #244B50;
+ padding-bottom: 4px;
+ line-height: 150%;
+ font-family: 'Playfair Display', serif;
+}
+
+h3 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #043f47;
+    padding: 8px;
+}
+
+ol {
+ padding-left: 24px;
+}
+
+footer {
+    background-color : #244B50;
+    text-align: center;
+    padding-bottom: 24px;
+    color: #F7F5EF
+}
+
